@@ -22,5 +22,5 @@ I'm a frontend and product engineer in Ibadan, Nigeria (UTC+1). I build web apps
 
 - **Frontend:** React, Next.js, TypeScript, Angular, Astro, Tailwind CSS, GSAP, Framer Motion
 - **Data and payments:** Supabase, Paystack
-- **CMS:** Sanity, Hygraph, Contentful, Webstudio, Webflow
+- **CMS:** Sanity, Hygraph, Contentful, Webstudio, Webflow, WordPress
 - **AI and automation:** Claude API, OpenAI API, n8n
